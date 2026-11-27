@@ -102,24 +102,26 @@ class Arc:
 
         .. table:: Available channels
 
-            ======= ============== =======
-            Channel Description    Unit
-            ======= ============== =======
-            **mc**  Main Current   A
-            **mp**  Main Power     W
-            **mv**  Main Voltage   V
-            **ac**  ADC Current    A
-            **ac**  ADC Power      W
-            **av**  ADC Voltage    V
-            **sp**  Sense+ Voltage V
-            **sn**  Sense- Voltage V
-            **vb**  VBUS           V
-            **vj**  DC Jack        V
-            **tp**  Temperature    °C
-            **rx**  UART logs      text
-            **i1**  GPI1           Digital
-            **i2**  GPI2           Digital
-            ======= ============== =======
+            ========= ============== =======
+            Channel   Description    Unit
+            ========= ============== =======
+            **mc**    Main Current   A
+            **mp**    Main Power     W
+            **mv**    Main Voltage   V
+            **ac**    ADC Current    A
+            **ac**    ADC Power      W
+            **av**    ADC Voltage    V
+            **sp**    Sense+ Voltage V
+            **sn**    Sense- Voltage V
+            **vb**    VBUS           V
+            **vj**    DC Jack        V
+            **tp**    Temperature    °C
+            **rx**    UART logs      text
+            **gpi1**  GPI1           Digital
+            **gpi2**  GPI2           Digital
+            **gpio1** GPO1/GPIO1     Digital
+            **gpio2** GPO2/GPIO2     Digital
+            ========= ============== =======
 
         Args:
             channel (str): Name of the channel to enable or disable.
