@@ -2,6 +2,15 @@
 
 Client v1.0.8 breaks compatibility with Otii 2, we recommend you to upgrade to Otii 3.
 
+## Release 1.0.14
+
+New functionality in client v1.0.14 requiring [Otii software v3.7.7 or later](https://www.qoitech.com/download):
+
+- Enable recording of GPO/GPIO.
+- New API for configuring GPIO pins on Ace: `config_gpio`.
+- Automatic license handling now works with offline licenses.
+- Improved automatic license handling when using a license pool.
+
 ## Release 1.0.13
 
 New functionality in client v1.0.13 requiring [Otii software v3.7.3 or later](https://www.qoitech.com/download):
